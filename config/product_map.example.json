@@ -1,0 +1,8 @@
+{
+  "only_mapped": true,
+  "ignore": [],
+  "classes": {
+    "croissant": { "product_id": "BK-CROISSANT", "name": "Croissant", "aliases": ["Butter Croissant"] },
+    "muffin": { "product_id": "BK-MUFFIN", "name": "Muffin" }
+  }
+}
