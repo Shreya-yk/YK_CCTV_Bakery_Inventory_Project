@@ -1,0 +1,20 @@
+[
+  "backend/tests/test_business_date.py::test_business_date_uses_ist_not_utc_around_midnight",
+  "backend/tests/test_business_date.py::test_legacy_database_with_data_is_treated_as_production",
+  "backend/tests/test_business_date.py::test_poc_mode_is_isolated_and_supports_full_historical_workflow",
+  "backend/tests/test_business_date.py::test_reset_can_be_disabled",
+  "backend/tests/test_business_date.py::test_reset_clears_today_and_allows_same_data_again",
+  "backend/tests/test_business_date.py::test_reset_leaves_other_days_alone",
+  "backend/tests/test_business_date.py::test_sales_timestamps_are_compared_in_store_time",
+  "backend/tests/test_business_date.py::test_stale_session_can_analyse_but_cannot_record",
+  "backend/tests/test_business_date.py::test_status_reports_server_business_date",
+  "backend/tests/test_business_date.py::test_test_mode_refuses_to_open_production_database",
+  "backend/tests/test_headcount.py::test_container_boxes_are_dropped",
+  "backend/tests/test_headcount.py::test_group_maps_many_classes_to_one_product",
+  "backend/tests/test_headcount.py::test_wildcard_sales_aggregate_per_transaction",
+  "backend/tests/test_workflow.py::test_audit_log_is_append_only",
+  "backend/tests/test_workflow.py::test_cross_product_shortage_and_excess_do_not_cancel",
+  "backend/tests/test_workflow.py::test_full_daily_workflow",
+  "backend/tests/test_workflow.py::test_model_unavailable_refuses_analysis",
+  "backend/tests/test_workflow.py::test_operator_is_automatic"
+]
